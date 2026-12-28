@@ -15,9 +15,7 @@ Requirements
 How to Build
 
 1. Place `illvelo.zip` and `naomi.zip` in the same folder as the build script.
-2. Run:
-
-```bash
+2. Run:```bash
 python3 build_illvelo.pyOr with explicit paths:Bashpython3 build_illvelo.py --rom illvelo.zip --bios naomi.zip --out "Illvelo DC"The finished disc will appear in the output folder as a .gdi (and related tracks). You can run it in Flycast or copy it to a GDEMU / MODE.Status (Real Hardware)
 Native vertical mode: Runs at full 60 fps on real Dreamcast.
 Horizontal mode exists but currently has significant slowdown.
