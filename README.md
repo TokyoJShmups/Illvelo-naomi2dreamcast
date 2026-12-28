@@ -21,7 +21,7 @@ Native vertical mode: Runs at full 60 fps on real Dreamcast.
 Horizontal mode exists but currently has significant slowdown.
 Background texture streaming is used to keep memory usage under control.
 Controls
-ActionDreamcast ButtonMoveD-Pad / AnalogShotABomb / SpecialBStartStart(Exact button mapping may vary slightly depending on the final loader.)Notes
+Action Dreamcast Button MoveD-Pad / AnalogShot A Bomb / Special B Start Start (Exact button mapping may vary slightly depending on the final loader.) Notes
 This is a fan project and is not affiliated with Milestone or Sega.
 You must own/dump the original game yourself.
 Based on research and techniques from the Naomi → Dreamcast community (including CaptainKoffski’s work).
