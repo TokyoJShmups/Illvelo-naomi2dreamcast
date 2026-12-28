@@ -4,7 +4,7 @@ Unofficial fan port of **Illvelo** (Milestone, Sega Naomi) to Dreamcast.
 
 This kit lets you build a Dreamcast disc image of Illvelo using your own game data. No ROMs or game assets are included.
 
-## Requirements
+Requirements
 
 | File | Description |
 |------|-------------|
@@ -12,7 +12,7 @@ This kit lets you build a Dreamcast disc image of Illvelo using your own game da
 | `naomi.zip` | MAME Naomi BIOS set (any set containing `epr-21576*.ic27`) |
 | Python 3.8+ | Required to run the build script |
 
-## How to Build
+How to Build
 
 1. Place `illvelo.zip` and `naomi.zip` in the same folder as the build script.
 2. Run:
